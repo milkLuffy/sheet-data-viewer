@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Sheet 資料展示</title>
+    <style>
+        body { font-family: sans-serif; margin: 20px; background-color: #f4f4f9; }
+        h1 { color: #333; }
+        .item-card {
+            background: white;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .item-card h2 { margin-top: 0; color: #007bff; }
+        .item-card p { margin: 5px 0; }
+        .price { font-weight: bold; color: #28a745; font-size: 1.2em; }
+    </style>
+</head>
+<body>
+    <h1>☕ 產品清單 (來自 Google Sheet)</h1>
+    <div id="data-container">
+        <p>載入中...</p>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="upload.js"></script>
+</body>
+</html>
